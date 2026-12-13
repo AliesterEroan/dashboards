@@ -1,5 +1,10 @@
 # Dashboards — PLC/HMI Web Interfaces
 
+<div align="center">
+  <img src="assets/icon.png" alt="dashboards Icon" width="128">
+</div>
+
+
 > Static HTML HMI pages designed for a Siemens PLC web server (TIA Portal / WinCC-style AWP tags): a conveyor + RFID control dashboard and earlier mockups — front-end only, no backend.
 
 These are **front-end mockups/templates for industrial HMI screens**. The "Web Interface" version is wired to a PLC: it polls a `data.html` JSON endpoint every 400 ms and POSTs forms whose field names are PLC tag names. The "Testing Web" versions are earlier static iterations with hardcoded values.
